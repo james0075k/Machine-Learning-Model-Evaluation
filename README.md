@@ -13,6 +13,26 @@ This repository contains the complete performance evaluation of different Machin
 - Regression Models
 - Feature Scaling Methods
 
+
+---
+
+## 📊 Complete Results (Interactive Spreadsheet)
+
+For detailed numerical results across all categories, refer to the interactive Google Sheets document:
+
+<p align="center">
+  <a href="https://docs.google.com/spreadsheets/d/14TxPrEAlK0tVUISPH_6hw9soZMgb6FB_9sv2CrN5dU4/edit?usp=sharing" target="_blank">
+    <b>📥 Open Full Evaluation Table</b>
+  </a>
+</p>
+
+
+
+
+---
+
+
+
 ---
 
 ## 📋 Complete Results Table
